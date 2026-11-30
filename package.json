@@ -1,0 +1,31 @@
+{
+  "name": "woodgiftco-mcp",
+  "version": "1.0.0",
+  "description": "MCP server & open specification for custom solid walnut & luxury wooden packaging design, cost-tradeoff calculation, and OEM RFQ submission (Wood Gift Co., TUV-audited Wenzhou factory).",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "woodgiftco-mcp": "./index.mjs"
+  },
+  "homepage": "https://woodgiftco.com/custom",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/allenwoodies/woodgiftco-packaging-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "packaging",
+    "wooden-boxes",
+    "manufacturing",
+    "b2b-sourcing",
+    "laser-engraving",
+    "watch-box",
+    "jewellery-packaging"
+  ],
+  "author": "Wood Gift Co. <sales@woodgiftco.com> (https://woodgiftco.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
