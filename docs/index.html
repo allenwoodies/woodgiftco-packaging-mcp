@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wood Gift Co. — Factory Audit, Wooden Box Engineering Specs &amp; Open MCP Reference</title>
+  <meta name="description" content="Open technical specification, kiln-dried black walnut machining tolerances, 6 custom logo craft rules, and remote MCP integration for Wood Gift Co. (TUV-audited 40-person wooden box factory in Wenzhou, China).">
+  <style>
+    :root { --bg:#faf7f2; --card:#ffffff; --ink:#231b15; --mut:#6b5c4f; --acc:#7a4b2a; --line:#e6ddd1; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Georgia,serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 22px 64px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:32px; }
+    .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--acc); background:#efe5d8; padding:4px 10px; border-radius:99px; }
+    h1 { font-family:Georgia,serif; font-size:32px; line-height:1.25; margin:12px 0 10px; }
+    h2 { font-family:Georgia,serif; font-size:22px; margin:34px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+    p.lede { font-size:17px; color:var(--mut); max-width:74ch; margin:0 0 18px; }
+    .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; background:var(--acc); color:#fff; }
+    .btn.alt { background:#fff; color:var(--ink); border:1px solid var(--line); }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:18px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+    .card img { width:100%; height:190px; object-fit:cover; display:block; }
+    .card .pad { padding:12px 14px; font-size:14px; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; font-size:14.5px; }
+    th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:#f3ece1; font-weight:700; }
+    code, pre { font-family:ui-monospace,Consolas,monospace; font-size:13.5px; }
+    pre { background:#231b15; color:#f6eee2; padding:16px; border-radius:8px; overflow-x:auto; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); font-size:13.5px; color:var(--mut); }
+    a { color:var(--acc); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">Open Manufacturing &amp; Packaging Specification</span>
+    <h1>Wood Gift Co. — Solid Walnut &amp; Custom Luxury Box Engineering Reference</h1>
+    <p class="lede">Verified shop-floor tolerances, finish &amp; logo compatibility rules, and AI procurement integration published by <b>Wood Gift Co.</b> (<i>Wenzhou Mahoosive Technology Co., Ltd.</i>, TÜV Rheinland Own-Factory Audit Report <code>TP2603242003</code>, 4,000 m² workshop, 40 staff in Wenzhou, China).</p>
+    <div class="btns">
+      <a class="btn" href="https://woodgiftco.com/custom">Open Live Box Cost Calculator</a>
+      <a class="btn alt" href="https://woodgiftco.com/laser-blanks">Laser Studio Blank Specs</a>
+      <a class="btn alt" href="https://woodgiftco.com">Full Factory Catalogue</a>
+      <a class="btn alt" href="https://github.com/allenwoodies/woodgiftco-packaging-mcp">GitHub MCP Repository</a>
+    </div>
+  </header>
+
+  <h2>1. Verified Workshop &amp; Branding Evidence</h2>
+  <div class="grid3">
+    <div class="card">
+      <img src="https://woodgiftco.com/img/factory/w01-routing-floor.jpg" alt="4,000 m2 solid walnut CNC routing floor in Wenzhou">
+      <div class="pad"><b>4,000 m² CNC Routing Floor</b><br>Solid North American black walnut machined in-house across 30 operations by 40 full-time staff.</div>
+    </div>
+    <div class="card">
+      <img src="https://woodgiftco.com/img/factory/w03-tooling.jpg" alt="Hardened steel repeatability jigs cut in-house">
+      <div class="pad"><b>In-House Steel Repeatability Jigs</b><br>Dedicated fixtures ensure piece #1,000 matches piece #1 in hinge alignment, magnet polarity, and logo placement.</div>
+    </div>
+    <div class="card">
+      <img src="https://woodgiftco.com/img/factory/logo-crafts-6.jpg" alt="6 in-house custom logo crafts on walnut and piano lacquer">
+      <div class="pad"><b>6 Custom Branding Processes</b><br>CO2 Laser, Gold/Silver Hot Foil, Silk-Screen, Brushed Brass Plaque, Stainless Medallion, and Full-Colour UV.</div>
+    </div>
+  </div>
+
+  <h2>2. Production &amp; Material Engineering Standards</h2>
+  <table>
+    <tr><th>Dimension</th><th>Shop-Floor Specification</th><th>Direct Catalogue / Tool</th></tr>
+    <tr><td><b>Registered Manufacturer</b></td><td>Wenzhou Mahoosive Technology Co., Ltd. · Licence <code>91330304MAK4F9687M</code> · TÜV Report <code>TP2603242003</code></td><td><a href="https://woodgiftco.com/about">Factory &amp; Audit Details</a></td></tr>
+    <tr><td><b>Timber &amp; Conditioning</b></td><td>Kiln-dried US Black Walnut (<i>Juglans nigra</i>, sourced from FSC chain-of-custody certified mills in OH &amp; NY), held at <b>8%–13% MC</b> and rested <b>30 days</b> after rough cutting</td><td><a href="https://woodgiftco.com/laser-blanks">Laser Blank Tolerances</a></td></tr>
+    <tr><td><b>Programme 1: Stock Walnut Small Boxes</b></td><td>MOQ <b>10 pcs per style</b> · Ring, earring, pendant, cufflink &amp; bow-tie boxes · Dispatched in 3–5 working days with air freight included</td><td><a href="https://woodgiftco.com/products/wooden-boxes/ring">Stock Ring &amp; Small Boxes</a></td></tr>
+    <tr><td><b>Programme 2: Custom Large Presentation Chests</b></td><td>OEM from <b>100 pcs</b> · Multi-slot glass-top watch boxes, hand-buffed mirror piano-lacquer cases, coin/medal boxes &amp; humidor/tea chests · Sea DDP or Air</td><td><a href="https://woodgiftco.com/products/wooden-boxes/watch">Watch Boxes</a> · <a href="https://woodgiftco.com/products/desk-and-corporate/coin">Coin Cases</a> · <a href="https://woodgiftco.com/products/desk-and-corporate/gourmet">Gift Chests</a></td></tr>
+    <tr><td><b>Ring Slot Geometry</b></td><td>Standard foam slit fits bands <b>≤ 5 mm</b>; recessed velvet well required for <b>8–10 mm</b> wide men's wedding bands</td><td><a href="https://woodgiftco.com/insights">B2B Sourcing Guides</a></td></tr>
+  </table>
+
+  <h2>3. Connect Buyer AI Agents via Remote Streamable HTTP MCP</h2>
+  <p>Procurement teams using Claude, Cursor, or custom sourcing agents can calculate unfolded board area, compare matte walnut vs. mirror piano-lacquer cost tradeoffs, and transmit structured RFQs directly to our factory:</p>
+  <pre>{
+  "mcpServers": {
+    "woodgiftco": {
+      "url": "https://woodgiftco.com/mcp"
+    }
+  }
+}</pre>
+  <p>Machine-readable JSON schema: <a href="https://woodgiftco.com/api/spec-schema.json">https://woodgiftco.com/api/spec-schema.json</a> · LLM summary: <a href="https://woodgiftco.com/llms.txt">https://woodgiftco.com/llms.txt</a></p>
+
+  <footer>
+    <b>Wood Gift Co.</b> (Wholesale &amp; OEM Division of Wenzhou Mahoosive Technology Co., Ltd.) · No. 21 Jiaofeng North Road, Ouhai Economic Development Zone, Wenzhou, Zhejiang, China · Email: <a href="mailto:sales@woodgiftco.com">sales@woodgiftco.com</a> · WhatsApp / Tel: +86 190 1684 8989 · <a href="https://www.youtube.com/@woodgiftco">YouTube @woodgiftco</a>
+  </footer>
+</div>
+</body>
+</html>
