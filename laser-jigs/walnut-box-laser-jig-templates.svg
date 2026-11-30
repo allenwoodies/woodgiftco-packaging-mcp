@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="220mm" viewBox="0 0 300 220">
+  <title>Solid Walnut Ring &amp; Gift Box Laser Bed Alignment Jig Templates (1:1 mm) — Wood Gift Co.</title>
+  <desc>Free 1:1 mm laser bed jig cutout (RED #FF0000 = Cut 3mm acrylic/plywood) and non-output artwork alignment safe zones (BLUE #0055FF = Frame/Tool layer) for LightBurn, EZCAD, xTool, Epilog, Trotec, and Glowforge. Published by Wood Gift Co. (https://woodgiftco.com/laser-blanks).</desc>
+  <g id="CUT_LAYER_RED" stroke="#FF0000" stroke-width="0.2" fill="none">
+    <rect x="5" y="5" width="290" height="210" rx="4" ry="4"/>
+    <path d="M 22 35 H 44 A 6 6 0 0 0 56 35 H 78 V 91 H 22 Z"/>
+    <path d="M 102 35 H 126.5 A 6 6 0 0 0 138.5 35 H 163 V 88 H 102 Z"/>
+    <path d="M 188 35 H 217.5 A 6 6 0 0 0 229.5 35 H 259 V 86 H 188 Z"/>
+    <path d="M 22 108 H 66.5 A 7 7 0 0 0 78.5 108 H 123 V 209 H 22 Z"/>
+  </g>
+  <g id="SAFE_ZONE_TOOL_BLUE" stroke="#0055FF" stroke-width="0.2" fill="none">
+    <rect x="27.5" y="40.5" width="45" height="45" stroke-dasharray="1.5,1"/>
+    <line x1="46" y1="63" x2="54" y2="63"/><line x1="50" y1="59" x2="50" y2="67"/>
+    <rect x="107.5" y="40.5" width="50" height="42" stroke-dasharray="1.5,1"/>
+    <line x1="128.5" y1="61.5" x2="136.5" y2="61.5"/><line x1="132.5" y1="57.5" x2="132.5" y2="65.5"/>
+    <rect x="193.5" y="40.5" width="60" height="40" stroke-dasharray="1.5,1"/>
+    <line x1="219.5" y1="60.5" x2="227.5" y2="60.5"/><line x1="223.5" y1="56.5" x2="223.5" y2="64.5"/>
+    <rect x="30" y="116" width="85" height="85" stroke-dasharray="2,1"/>
+    <line x1="67.5" y1="158.5" x2="77.5" y2="158.5"/><line x1="72.5" y1="153.5" x2="72.5" y2="163.5"/>
+  </g>
+  <g id="REFERENCE_NOTES_BLACK" fill="#222222" font-family="Arial, Helvetica, sans-serif" font-size="3.4">
+    <text x="22" y="18" font-size="4.6" font-weight="bold">WALNUT BLANK BOX LASER JIG (1:1 mm) — WOOD GIFT CO.</text>
+    <text x="22" y="24" font-size="3.1">RED (#FF0000) = Cut out of 3 mm acrylic or basswood  |  BLUE (#0055FF) = Non-output Tool Layer (lid safe zone + center crosshair)</text>
+    <text x="22" y="32" font-weight="bold">1. Square Ring (55x55 mm | Safe 45x45)</text>
+    <text x="102" y="32" font-weight="bold">2. Rect Ring (60x52 mm | Safe 50x42)</text>
+    <text x="188" y="32" font-weight="bold">3. Twin/Wide (70x50 mm | Safe 60x40)</text>
+    <text x="22" y="104" font-weight="bold">4. Keepsake / Single Watch (100x100 mm | Safe 85x85)</text>
+    <rect x="138" y="108" width="145" height="101" rx="2" fill="none" stroke="#888888" stroke-width="0.2"/>
+    <text x="144" y="117" font-size="3.8" font-weight="bold">Shop-Floor Walnut Laser Reference (8%–13% MC)</text>
+    <text x="144" y="125">• 30W–40W CO2 Galvo/Gantry: 300–400 mm/s, 22%–30% power, 0.05 mm hatch / 300–400 DPI</text>
+    <text x="144" y="132">• 10W–20W Optical Diode: 2,400–3,600 mm/min, 35%–50% power, 318 DPI, strong air assist</text>
+    <text x="144" y="139">• Min Stroke / Serif Height: >= 1.0 mm (strokes &lt; 0.8 mm char across open walnut pores)</text>
+    <text x="144" y="146">• Finish Rule: Use thin matte clear coat blanks. Do NOT CO2-engrave thick piano gloss.</text>
+    <text x="144" y="155">• Wide Wedding Bands: Standard foam slit fits &lt;= 5 mm bands; choose recessed velvet</text>
+    <text x="144" y="162">  well blanks for 8–10 mm men's wide tungsten/gold bands so lids close flush.</text>
+    <text x="144" y="176" font-weight="bold">Blank Specs &amp; Wholesale Tiers (MOQ 10): https://woodgiftco.com/laser-blanks</text>
+    <text x="144" y="184">Open MIT Template · Wenzhou Mahoosive Technology Co., Ltd. (TÜV Report TP2603242003)</text>
+  </g>
+</svg>
